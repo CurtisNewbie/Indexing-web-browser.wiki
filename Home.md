@@ -15,5 +15,8 @@ OrQuery: is the set union of the results. For the infix query, it can only consi
 NotQuery: is the set difference between the set of all documents (that the users browsed) and the result of the component in the NotQuery. NotQuery can always has one component, e.g., not(query) / not query
 
 Example of Infix query: "(whale and fish) and not elephant"
-
 Example of Prefix query: "and(and(whale,fish),not(elephant))"
+
+Screenshot of the program:
+[Screenshot of the web browser](https://user-images.githubusercontent.com/45169791/58969625-ec993180-87af-11e9-9a8b-4b3d5fe7fa64.PNG)
+
