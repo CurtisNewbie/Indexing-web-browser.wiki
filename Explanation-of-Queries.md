@@ -1,4 +1,4 @@
-<h2>5. Explanation of Queries</h2>
+<h2>Explanation of Queries</h2>
 
 <h3>Operators</h3>
 
