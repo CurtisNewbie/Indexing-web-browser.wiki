@@ -1,14 +1,12 @@
-<h2>Explanation of Queries</h2>
-
-<h3>Operators</h3>
+<h2>Operators</h2>
 
 To use the infix and prefix queries, it's essential to understand the operators available. In this program, there are three types of <b>operators</b>, they are:
 
-    AND operator - the set intersection of the results
-    OR operator - the set union of the results
-    NOT operator - the set difference, or the results other than that for the word in this NOT query
+- AND operator: the set intersection of the results
+- OR operator: the set union of the results
+- NOT operator: the set difference, or the results other than that for the word in this NOT query
 
-<h3>Infix and Prefix Queries</h3>
+<h2>Infix and Prefix Queries</h2>
 
 <b>Infix Queries</b> refer to the queries wherein the operators are declared between normal words. <b>Prefix Queries</b> refer to those queries wherein the operators are declared before normal words, the parentheses and comma are needed. <b>They can be nested as long as the fundamental rules of syntax are met.</b>
 
@@ -23,11 +21,11 @@ They are as follows:
 
     Prefix Query:
     	Syntax: operator ([Subquery],[Subquery],[Subquery]...)
-    	"AND(apple, orange)"
+    	e.g., "AND(apple, orange)"
 
-So, for the example above, the two queries are looking for set intersection of results of "apple" and "orange", or i.e., which webpage has both "apple" and "orange".
+So, for the examples above, the two queries are looking for set intersection of results of "apple" and "orange", or i.e., which webpage has both "apple" and "orange".
 
-<h3>Rules for Infix Query</h3>
+<h2>Rules for Infix Query</h2>
 
 This section describes the fundamental rules for Infix Query. <b>The fundamental rule is that there must be an operator between any two subqueries or words. Further, both infix query and prefix query can be nested, thus there can be subquries.</b> For example:
 
@@ -67,7 +65,7 @@ More examples of infix query:
     "whale and (apple or pig or dog)"
     "not dog and not pig"
 
-<h3>Rules for Prefix Query</h3>
+<h2>Rules for Prefix Query</h2>
 
 Prefix queries have more restriction on the syntax, however, it may be easier to use to build a query.<b> For each query or subquery, an operator must be declared at the beginnin, and there must be parentheses covering the rest of the subquery or words.</b> For example,
 
